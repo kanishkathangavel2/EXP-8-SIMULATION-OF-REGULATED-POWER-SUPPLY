@@ -29,25 +29,25 @@ Procedure
 •	Rectifier output 
 •	Filter output 
 •	Regulated output 
-•	Load voltage 
-________________________________________
-Observation
+•	Load voltage
+
+CIRCUIT DIAGRAM:
+<img width="1600" height="365" alt="WhatsApp Image 2026-11-26 at 10 45 04 AM" src="https://github.com/user-attachments/assets/45ae1b1a-e959-43a8-bd4d-b2d5fc0806bb" />
+
+AC INPUT WAVEFORM:
+<img width="1600" height="475" alt="WhatsApp Image 2026-11-26 at 10 45 16 AM" src="https://github.com/user-attachments/assets/312b6064-eab2-44b2-b39e-cfa30ca2b843" />
+
+OUTPUT GRAPH:
+SIGNAL OUTPUT WITHOUT FILTER:
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-26 at 10 45 25 AM" src="https://github.com/user-attachments/assets/1f519b42-ab5b-4e78-a5fe-6cb0f5fffa23" />
+
+SIGNAL OUTPUT WITH FILTER:
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-26 at 10 45 34 AM" src="https://github.com/user-attachments/assets/bc53ecc6-1152-4bb6-b72f-c3afecfff123" />
+
+<img width="1131" height="611" alt="WhatsApp Image 2026-11-26 at 10 45 42 AM" src="https://github.com/user-attachments/assets/70f96270-e5b5-4761-8102-a33b090ea27a" />
 
 
 
-
-1. AC Input Waveform
-The AC input waveform is observed in LTspice before applying it to the transformer.
-2. Transformer Output
-The transformer secondary output waveform is observed after running the simulation.
-3. Signal Output – Without Filter
-The output of the bridge rectifier is observed. The waveform is a pulsating DC waveform.
-4. Signal Output – With Filter
-The smoothing capacitor is connected across the rectifier output. The capacitor reduces the variations in the rectified waveform and produces a smoother DC output.
-5. Stable Regulated DC Output
-The Zener diode regulator and load are connected. A stable regulated DC output is obtained at the load.
-________________________________________
-Result
-
+Result:
 
 Thus, the regulated power supply was simulated using LTspice. The output waveform at each stage was observed and analysed, and a stable regulated DC output was obtained at the load. 
